@@ -22,9 +22,12 @@ You own it from requirements to closure and steer **Quality, Cost and Delivery (
 | `01_WPD.md`, `01_Technical_Decision.xlsx` | Requirements, takt, option decision, Work Package Description |
 | `02_Kalkulation_Angebot.xlsx` | WBS, PERT estimate, cost, offer price, margin |
 | `04_Schedule/` | GanttProject schedule |
-| **`Projektmonitor_WP03.xlsx`** | **Control workbook, 6 sheets: Stammdaten · Ressourcen · Termine · Kosten · EV · QCD_Cockpit** |
+| **`Projektmonitor_WP03.xlsx`** | **Control workbook, 6 sheets: Stammdaten · Ressourcen · Termine · Kosten · EV · QCD-Cockpit** |
 | `06_Change_Request_CR01.md` | Formal change request (Nachtrag) |
 | `08_*.md` | Status report (EN), Lenkungskreis-Vorlage (DE), lessons learned |
+
+## How to fill the workbooks
+Step-by-step instructions, terms and formulas: **`docs/Arbeitsanleitung.md`**. The workbooks themselves contain only project content.
 
 ## Task list – tick off as you go (`[x]`)
 
@@ -53,28 +56,28 @@ You own it from requirements to closure and steer **Quality, Cost and Delivery (
 - [ ] 4.2 Kosten column A (Ursprungsbudget) per cost element
 - [ ] 4.3 EV technique per deliverable; PV baseline P1–P4
 
-### Hour 5 – QCD system → sheet **QCD_Cockpit (1, 3)**, **Stammdaten (checks)**
+### Hour 5 – QCD system → sheet **QCD-Cockpit (1, 3)**, **Stammdaten (checks)**
 - [ ] 5.1 KPI catalogue: ≥ 2 KPIs each for Q, C, D with formula, target, thresholds, source, owner
 - [ ] 5.2 Escalation rules
 - [ ] 5.3 Build the 4 consistency checks on Stammdaten
 
-### Hour 6 – Change control & risks → sheet **QCD_Cockpit (4)**, `06_Change_Request_CR01.md`
+### Hour 6 – Change control & risks → sheet **QCD-Cockpit (4)**, `06_Change_Request_CR01.md`
 - [ ] 6.1 Classify each event: customer change / internal / supplier; Nachtrag or absorb
 - [ ] 6.2 Effort, cost, price and expected value per event; check coverage by risk reserve
 - [ ] 6.3 Write CR-01
 
-### Hour 7 – Period close P1 and P2 → sheets **Ressourcen (6), Kosten, EV (3–4), Termine (1–3), QCD_Cockpit (2, 5)**
+### Hour 7 – Period close P1 and P2 → sheets **Ressourcen (6), Kosten, EV (3–4), Termine (1–3), QCD-Cockpit (2, 5)**
 - [ ] 7.1 Actual hours per period from the cumulative SAP values
 - [ ] 7.2 Kosten: Ist, Obligo, Noch zu buchen, Gesamt, Abweichung; margin forecast
 - [ ] 7.3 EV: progress check, EV, AC, CPI, SPI, EAC ×3, TCPI; compare with bottom-up EAC
 - [ ] 7.4 Termine: forecast, OTD, milestone adherence, RFT, OQD
-- [ ] 7.5 QCD_Cockpit: traffic lights, escalations, recovery plan with recalculated forecast
+- [ ] 7.5 QCD-Cockpit: traffic lights, escalations, recovery plan with recalculated forecast
 
 ### Hour 8 – Reporting & closure
 - [ ] 8.1 Status report EN → `08_Status_Report_EN.md`
 - [ ] 8.2 Lenkungskreis-Vorlage DE → `08_Lenkungskreis_DE.md`
 - [ ] 8.3 Lessons learned → `08_Lessons_Learned.md`
-- [ ] 8.4 Rewrite this README: problem → decisions → QCD results (screenshot of the QCD_Cockpit)
+- [ ] 8.4 Rewrite this README: problem → decisions → QCD results (screenshot of the QCD-Cockpit)
 
 ## Glossary
 FAL – Final Assembly Line · WP – Work Package (Arbeitspaket) · PSP – Projektstrukturplan (WBS) · WPD – Work Package Description ·
