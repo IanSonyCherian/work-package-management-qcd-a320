@@ -1,0 +1,7 @@
+role,short,location,sales_rate_eur_per_h,internal_cost_rate_eur_per_h,availability_pct,absence
+Work Package Manager,WPM,Hamburg,105,68,50,
+Manufacturing Engineer A,MEA,Hamburg,90,58,100,holiday W10-W11
+Manufacturing Engineer B,MEB,Hamburg,90,58,80,
+Quality Engineer,QE,Hamburg,90,58,50,
+Tool Designer,TD,Nearshore,55,32,100,
+Industrial Engineer,IE,Nearshore,55,32,50,available from W5

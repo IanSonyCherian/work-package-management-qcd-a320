@@ -1,0 +1,11 @@
+ncr_id,month,operation,defect
+NCR-01,M1,H,Wrong fastener installed
+NCR-02,M1,D,Harness chafing
+NCR-03,M2,B,Missing torque stamp on bracket
+NCR-04,M2,H,Wrong fastener installed
+NCR-05,M3,C,Missing torque stamp on bracket
+NCR-06,M3,G,Hole position out of tolerance
+NCR-07,M4,H,Wrong fastener installed
+NCR-08,M5,B,Missing torque stamp on bracket
+NCR-09,M5,D,Harness chafing
+NCR-10,M6,G,Hole position out of tolerance

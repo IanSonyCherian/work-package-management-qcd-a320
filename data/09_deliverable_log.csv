@@ -1,0 +1,8 @@
+id,deliverable,item,due_week,submitted_week,review_result,findings
+DL-01,D1,Time study report Station X,W2,W2,accepted,0
+DL-02,D1,Precedence graph and balancing variants,W3,W3,accepted with comments,2
+DL-03,D1,Line balancing study final,W4,W5,accepted,0
+DL-04,D2,Jig concept,W5,W5,accepted,1
+DL-05,D2,Jig specification draft,W7,W8,rejected,3
+DL-06,D3,SOI pages 1-4,W8,W8,accepted with comments,1
+DL-07,D3,SOI pages 5-8,W8,,not submitted,

@@ -1,0 +1,5 @@
+tools/*/
+~$*
+.~lock.*
+*.tmp
+.DS_Store
