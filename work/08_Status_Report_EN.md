@@ -2,7 +2,7 @@
 
 **Overall status:** 🟢 / 🟠 / 🔴 (pick one, justify in one line)
 
-## QCD summary
+## QCD summary (link values from Projektmonitor sheet QCD_Cockpit)
 | | KPI | Target | Actual | Trend | Status |
 |---|---|---|---|---|---|
 | Quality | | | | | |

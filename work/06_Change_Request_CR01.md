@@ -1,31 +1,18 @@
-# Event log & change control (Hour 6)
-Formulas: `data/00_formula_reference.md`. Contract is fixed price: absorbed work reduces your margin.
+# CR-01 – Change Request (Nachtrag) – Task 6.3
 
-## 6.1 Event classification and decision
-Classes: customer change · internal problem · supplier risk.
-Decision: change request (CR) to customer · absorb internally · mitigate as risk.
-
-| Week | Event | Class | Inside WPD scope? (cite section) | Decision | Reason | Action owner |
-|---|---|---|---|---|---|---|
-| W3 | A321 variant, +6 SOI pages | | | | | |
-| W6 | MEA sick 2 weeks | | | | | |
-| W7 | Jig supplier +2 weeks | | | | | |
-| W8 | 3 design review findings, 40 h | | | | | |
-
----
-
-# CR-01 – Change Request (Task 6.2)
+Before writing: classify the events in Projektmonitor sheet **QCD_Cockpit**, section 4.
+Formulas: `data/00_formula_reference.md`. Contract is fixed price: work that is not covered by an approved CR reduces your margin.
 
 | Field | Entry |
 |---|---|
 | CR number | CR-01 |
-| Work package | WP-03 |
-| Raised by / date | |
-| Trigger | |
+| Work package / PSP | WP-03 / P-2027-0103-WP03 |
+| Raised by / week | |
+| Trigger (event / week) | |
 
 ## Description of change
 
-## Reason / origin
+## Reason / origin (why is it outside the agreed scope? cite WPD section)
 
 ## Impact
 | Dimension | Impact | Calculation / basis |

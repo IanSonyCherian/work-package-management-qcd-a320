@@ -2,7 +2,7 @@
 
 | Tool / repo | Use in task | Required? |
 |---|---|---|
-| Excel / LibreOffice Calc | 1–7 | Yes |
+| LibreOffice Calc / Excel | 1–7 | Yes |
 | GanttProject – https://github.com/bardsoftware/ganttproject | 4 | Yes |
 | airbus/discrete-optimization (SALBP module) – https://github.com/airbus/discrete-optimization | 1 – check your balancing against a solver | Optional |
 | mageshkamalnathan96/project-controls-toolkit – https://github.com/mageshkamalnathan96/project-controls-toolkit | 7 – compare your EVM numbers with a second calculation | Optional |

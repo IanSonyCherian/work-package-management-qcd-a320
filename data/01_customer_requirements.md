@@ -2,6 +2,7 @@
 
 Customer: Aircraft OEM, A320-family FAL Hamburg (fictional)
 Work package: WP-03 Industrialisation Station X – System Installation
+PSP element (WBS element in SAP): **P-2027-0103-WP03**
 
 | ID | Requirement |
 |---|---|
@@ -20,9 +21,16 @@ Work package: WP-03 Industrialisation Station X – System Installation
 ## Commercial frame
 - Contract type: **fixed price** (Festpreis) for the work package. Cost overruns reduce the provider's margin.
 - Target project margin of the provider: **≥ 25%**.
-- Changes in scope are paid only via an approved change request (CR).
+- Changes in scope are paid only via an approved change request (Nachtrag).
+
+## Subcontracting (Fremdleistung)
+- Tool Designer (TD) and Industrial Engineer (IE) are supplied by the provider's **nearshore entity** under a **purchase order (Bestellung)**.
+- The purchase order is placed at kick-off (W1). PO value = your planned hours × internal cost rate.
+- Commitment (Obligo) = PO value − cost already booked.
 
 ## Work package frame
+- Project start (W1): **Monday 4 January 2027**
 - Duration: 16 weeks (W1–W16)
+- Reporting periods (Berichtsperioden) of 4 weeks: **P1 = W1–W4 · P2 = W5–W8 · P3 = W9–W12 · P4 = W13–W16**
 - Deliverables: D1 Line balancing study · D2 Jig modification specification · D3 Updated SOIs (18 pages) · D4 FAI support & handover
 - Milestones: M0 Kick-off · M1 Line balancing approved · M2 Tooling design freeze · M3 SOI released · M4 FAI passed · M5 WP closure

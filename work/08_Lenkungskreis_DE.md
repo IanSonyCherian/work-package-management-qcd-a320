@@ -4,7 +4,7 @@
 
 ## 1. Ausgangslage (max. 3 Sätze)
 
-## 2. QCD-Status
+## 2. QCD-Status (Werte aus Projektmonitor, Blatt QCD_Cockpit)
 | | Kennzahl | Ziel | Ist | Bewertung |
 |---|---|---|---|---|
 | Qualität | | | | |

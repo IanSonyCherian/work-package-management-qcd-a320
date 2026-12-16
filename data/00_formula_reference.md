@@ -90,10 +90,37 @@ A deliverable that is due and not submitted counts as **late**.
 
 ---
 
-## 8. Risk
+## 8. Cost tracking per cost element (Projektmonitor, sheet Kosten)
+| Column | Formula |
+|---|---|
+| A – Ursprungsbudget (original budget) | from your offer calculation (frozen at kick-off) |
+| A' – Budget aktuell (current budget) | A + approved change requests (beauftragte Nachträge) |
+| B – Ist (actual cost to date) | booked hours × internal cost rate |
+| C – Obligo (commitment) | purchase order value − cost already booked (only for subcontracted work) |
+| D – Aktuell (incurred + committed) | B + C |
+| E – Noch zu buchen (estimate to complete, own staff) | remaining hours × internal cost rate |
+| G – Gesamtsumme (bottom-up EAC) | D + E |
+| H – Abweichung (variance) | A' − G → < 0 = overrun |
+
+The bottom-up EAC (re-estimate of the remaining work) should be compared with the EVM EAC (BAC ÷ CPI). A large gap needs an explanation.
+
+---
+
+## 9. Schedule (sheet Termine)
 | KPI | Formula |
 |---|---|
-| Risk score | probability (1–5) × impact (1–5) |
+| Milestone delay (weeks) | forecast or actual week − baseline week |
+| Milestone adherence (%) | milestones reached on baseline date ÷ milestones due × 100 |
+
+---
+
+## 10. Changes and risks (sheet QCD_Cockpit, section 4)
+| KPI | Formula |
+|---|---|
+| Risk score (qualitative) | probability (1–5) × impact (1–5) |
+| Expected value of a risk (Erwartungswert) | probability (%) × cost impact (€) |
+| Risk coverage check | Σ expected value of open risks ≤ risk reserve from the offer |
+
 
 ---
 
