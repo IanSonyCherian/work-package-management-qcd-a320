@@ -19,7 +19,7 @@ You own it from requirements to closure and steer **Quality, Cost and Delivery (
 ## Files in `work/`
 | File | Purpose |
 |---|---|
-| `01_WPD.md`, `01_Technical_Decision.xlsx` | Requirements, takt, option decision, Work Package Description |
+| `01_WPD.docx`, `01_Technical_Decision.xlsx` | Requirements, takt, option decision, Work Package Description |
 | `02_Kalkulation_Angebot.xlsx` | WBS, PERT estimate, cost, offer price, margin |
 | `04_Schedule/` | GanttProject schedule |
 | **`Projektmonitor_WP03.xlsx`** | **Control workbook, 6 sheets: Stammdaten · Ressourcen · Termine · Kosten · EV · QCD-Cockpit** |
@@ -31,7 +31,7 @@ Step-by-step instructions, terms and formulas: **`docs/Arbeitsanleitung.md`**. T
 
 ## Task list – tick off as you go (`[x]`)
 
-### Hour 1 – Requirements & WPD → `01_WPD.md`, `01_Technical_Decision.xlsx`
+### Hour 1 – Requirements & WPD → `01_WPD.docx`, `01_Technical_Decision.xlsx`
 - [ ] 1.1 Takt analysis; check REQ-02 (−10%) against REQ-01
 - [ ] 1.2 Work content, minimum sub-stations; decide option 1 or 2 (decides whether D2 exists)
 - [ ] 1.3 Clarification questions for vague requirements

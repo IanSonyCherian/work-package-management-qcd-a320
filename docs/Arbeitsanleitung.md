@@ -11,7 +11,7 @@ Save after every task: **Ctrl+S → "Use Excel 2007-365!"**, then commit.
 - **Taktanalyse:** takt time = how often one aircraft must leave the station (available time ÷ aircraft per month). It is a time limit, not the work needed.
 - **Austaktung:** X1 and X2 are two consecutive work positions of Station X. The aircraft section stays max. one takt at each. Rule 1: hours per position ≤ target takt. Rule 2: an operation can only be at X1 if all its predecessors are at X1.
 - **Entscheidung:** weights add up to 100%, score 1–5, weighted = weight × score.
-- Still to do: `01_WPD.md` sections 1–4 (takt analysis, technical decision, clarification questions, scope, requirements matrix).
+- Still to do: `01_WPD.docx` sections 3–5 (clarification questions, scope, requirements matrix) – open with LibreOffice Writer.
 
 ---
 
