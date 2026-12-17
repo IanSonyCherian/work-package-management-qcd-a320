@@ -17,7 +17,15 @@ Already done (your Hour 1 result). Nothing to fill.
 
 ---
 
-## Tab 5 Kalkulation (do this before tab 4)
+## Tab 3 Termine (status at KW 8)
+For each deliverable, using what happened (tab 6 Dokumente, tab 7 Risiken):
+- **I, Ende Prognose:** the week you now expect.
+- **J, Verzug:** `=I8-G8`
+- **K, Status:** erledigt / im Plan / verzögert.
+
+---
+
+## Tab 4 Kalkulation
 **Aufwandsschätzung, rows 9–16.** Type in row 9, then copy down to row 16:
 
 | Cell | Formula |
@@ -54,16 +62,16 @@ Already done (your Hour 1 result). Nothing to fill.
 
 ---
 
-## Tab 4 Ressourcen
+## Tab 5 Ressourcen
 **Stunden je Mitarbeiter, rows 9–14:**
-- G9 `=SUMIF('5 Kalkulation'!$E$9:$E$17;D9;'5 Kalkulation'!$I$9:$I$17)`
+- G9 `=SUMIF('4 Kalkulation'!$E$9:$E$17;D9;'4 Kalkulation'!$I$9:$I$17)`
 - H9 `=F9*40*E9`
 - I9 `=G9/H9`
 - Copy down to row 14.
 - Row 15: SUM of columns G, H and J.
 
 **Kapazitätsprüfung, rows 19–27:**
-- H19 `='5 Kalkulation'!I9`, and so on down to H27 `='5 Kalkulation'!I17`
+- H19 `='4 Kalkulation'!I9`, and so on down to H27 `='4 Kalkulation'!I17`
 - I19 `=F19*40*G19`
 - J19 `=H19/I19`
 - K19 `=IF(J19<=1;"ok";"Überlast")`
@@ -73,17 +81,9 @@ Already done (your Hour 1 result). Nothing to fill.
 
 ---
 
-## Tab 3 Termine (status at KW 8)
-For each deliverable, using what happened (tab 6 Dokumente, tab 7 Risiken):
-- **I, Ende Prognose:** the week you now expect.
-- **J, Verzug:** `=I8-G8`
-- **K, Status:** erledigt / im Plan / verzögert.
-
----
-
 ## Tab 6 QCD
 **Ist-Kosten, rows 9–14:**
-- D9 `='4 Ressourcen'!J9`
+- D9 `='5 Ressourcen'!J9`
 - F9 `=D9*E9`
 - Copy down to row 14.
 - F15 `=SUM(F9:F14)`
@@ -92,11 +92,11 @@ For each deliverable, using what happened (tab 6 Dokumente, tab 7 Risiken):
 
 | Cell | Formula |
 |---|---|
-| D19 | `='5 Kalkulation'!L9+'5 Kalkulation'!L10` |
-| D20 | `='5 Kalkulation'!L11+'5 Kalkulation'!L12` |
-| D21 | `='5 Kalkulation'!L13+'5 Kalkulation'!L14` |
-| D22 | `='5 Kalkulation'!L15+'5 Kalkulation'!L16` |
-| D23 | `='5 Kalkulation'!L17` |
+| D19 | `='4 Kalkulation'!L9+'4 Kalkulation'!L10` |
+| D20 | `='4 Kalkulation'!L11+'4 Kalkulation'!L12` |
+| D21 | `='4 Kalkulation'!L13+'4 Kalkulation'!L14` |
+| D22 | `='4 Kalkulation'!L15+'4 Kalkulation'!L16` |
+| D23 | `='4 Kalkulation'!L17` |
 
 - G19 `=D19*E19` (Planwert)
 - H19 `=D19*F19` (Fertigstellungswert)
@@ -115,7 +115,7 @@ For each deliverable, using what happened (tab 6 Dokumente, tab 7 Risiken):
 | H35 | Offene Findings | `=SUM(G28:G30)` |
 | H36 | CPI | `=H24/F15` |
 | H37 | EAC | `=D24/H36` |
-| H38 | Prognose Marge | `=('5 Kalkulation'!D28-H37-'5 Kalkulation'!D26)/'5 Kalkulation'!D28` |
+| H38 | Prognose Marge | `=('4 Kalkulation'!D28-H37-'4 Kalkulation'!D26)/'4 Kalkulation'!D28` |
 | H39 | SPI | `=H24/G24` |
 | H40 | Termintreue | `=COUNTIF(H28:H30;"ja")/3` |
 
@@ -139,7 +139,7 @@ For each deliverable, using what happened (tab 6 Dokumente, tab 7 Risiken):
 Row 4: copy the overloads from tab 4. Row 15: G15 `=SUM(G9:G14)` and M15 `=SUM(M9:M14)`.
 
 **Nachträge, rows 19–20:**
-- E19 `=6*'5 Kalkulation'!I13/18`
+- E19 `=6*'4 Kalkulation'!I13/18`
 - F19 `=E19*58`
 - G19 `=E19*90`
 - E20 `25`
@@ -148,6 +148,6 @@ Row 4: copy the overloads from tab 4. Row 15: G15 `=SUM(G9:G14)` and M15 `=SUM(M
 - **H, Status:** your decision, e.g. eingereicht / beauftragt / abgelehnt. Row 21 = sums.
 
 **Ergebnisprognose:**
-- D25 `='5 Kalkulation'!D28+G21`
+- D25 `='4 Kalkulation'!D28+G21`
 - D26 `='6 QCD'!H37+F21+SUM(I9:I14)`
 - D27 `=(D25-D26)/D25`

@@ -12,8 +12,8 @@ Als **Projektleiter** eines Ingenieursdienstleisters verantworte ich das Arbeits
 | 1 Stammdaten | Vertrag, Team, Stundensätze | Work Package Management |
 | 2 Taktanalyse | Taktzeit, Zielrate, gewählte Lösung | Manufacturing Engineering |
 | 3 Termine | Liefergegenstände, Kundenanforderungen, Abnahmekriterien, Prognose | Umsetzung von Kundenanforderungen |
-| 4 Ressourcen | Stunden je Mitarbeiter, Kapazitätsprüfung, Maßnahmen bei Überlast | Ressourcen- und Kapazitätsplanung |
-| 5 Kalkulation | Drei-Punkt-Aufwandsschätzung, Angebot, Marge | technische Angebote und Aufwandsschätzungen |
+| 4 Kalkulation | Drei-Punkt-Aufwandsschätzung, Angebot, Marge | technische Angebote und Aufwandsschätzungen |
+| 5 Ressourcen | Stunden je Mitarbeiter, Kapazitätsprüfung, Maßnahmen bei Überlast | Ressourcen- und Kapazitätsplanung |
 | 6 QCD | Ist-Kosten, Earned Value, CPI/SPI, Termintreue, First Time Right, Ampel | Steuerung von Quality, Cost und Delivery |
 | 7 Risiken & Nachträge | Risikoregister, Nachtragsliste, Ergebnisprognose | Projektabwicklung |
 

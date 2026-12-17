@@ -5,7 +5,7 @@ German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 1. Estimate & offer (Tab 5 Kalkulation) – Aufwandsschätzung, Angebot
+## 1. Estimate & offer (Tab 4 Kalkulation) – Aufwandsschätzung, Angebot
 | KPI | Formula |
 |---|---|
 | PERT expected value TE (Erwartungswert) | (O + 4·M + P) ÷ 6 |
@@ -19,7 +19,7 @@ German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 2. Capacity (Tab 4 Ressourcen) – Ressourcen- und Kapazitätsplanung
+## 2. Capacity (Tab 5 Ressourcen) – Ressourcen- und Kapazitätsplanung
 | KPI | Formula |
 |---|---|
 | Available hours per week | 40 h × availability % (0 h in absence weeks) |
