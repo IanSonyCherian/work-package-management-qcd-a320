@@ -5,7 +5,7 @@ German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 1. Estimate & offer (tab 2) – Aufwandsschätzung, Angebot
+## 1. Estimate & offer (Tab 5 Kalkulation) – Aufwandsschätzung, Angebot
 | KPI | Formula |
 |---|---|
 | PERT expected value TE (Erwartungswert) | (O + 4·M + P) ÷ 6 |
@@ -19,7 +19,7 @@ German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 2. Capacity (tab 2) – Ressourcen- und Kapazitätsplanung
+## 2. Capacity (Tab 4 Ressourcen) – Ressourcen- und Kapazitätsplanung
 | KPI | Formula |
 |---|---|
 | Available hours per week | 40 h × availability % (0 h in absence weeks) |
@@ -28,7 +28,7 @@ German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 3. Planned value (tab 3)
+## 3. Planned value (Tab 6 QCD)
 **PV per period** = budget of the work scheduled up to that period (cumulative).
 
 Earned value technique (EV-Methode) – choose **per deliverable before work starts**, document it, do not change it:
@@ -41,7 +41,7 @@ Earned value technique (EV-Methode) – choose **per deliverable before work sta
 
 ---
 
-## 4. Cost & Delivery – Earned Value Management (tab 3) – Earned-Value-Analyse
+## 4. Cost & Delivery – Earned Value Management (Tab 6 QCD) – Earned-Value-Analyse
 | KPI | Formula | Read it as |
 |---|---|---|
 | PV – Planned Value (Planwert) | budget of work scheduled to date | |
@@ -60,7 +60,7 @@ Earned value technique (EV-Methode) – choose **per deliverable before work sta
 
 ---
 
-## 5. Delivery KPIs (tab 3)
+## 5. Delivery KPIs (Tab 6 QCD)
 | KPI | Formula |
 |---|---|
 | OTD – On-Time Delivery of deliverables (%) | deliverables submitted on or before due date ÷ deliverables due × 100 |
@@ -70,7 +70,7 @@ A deliverable that is due and not submitted counts as **late**.
 
 ---
 
-## 6. Quality KPIs (tab 3)
+## 6. Quality KPIs (Tab 6 QCD)
 | KPI | Formula |
 |---|---|
 | RFT / FTR – Right First Time (%) | deliverables accepted at first submission ÷ deliverables submitted × 100 (define whether "accepted with comments" counts) |
@@ -80,7 +80,7 @@ A deliverable that is due and not submitted counts as **late**.
 
 ---
 
-## 7. Changes (tab 4)
+## 7. Risks and change requests (Tab 7)
 | KPI | Formula |
 |---|---|
 | Risk score (qualitative) | probability (1–5) × impact (1–5) |

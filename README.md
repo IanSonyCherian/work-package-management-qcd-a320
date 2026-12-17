@@ -1,23 +1,26 @@
-# Work Package Management & QCD Steering – A320-family Final Assembly Station
+# Projektmonitor – Arbeitspaket WP-03, Endmontage A320-Familie
 
-> **Fictional case, simulated data.** The methods are industry standard (PERT estimation, earned value management per ANSI/EIA-748, QCD KPIs); the numbers are invented. The workbook layout follows the project monitor used in my current project management role.
+> **Fiktiver Fall, simulierte Daten.** Methoden nach Industriestandard (Taktanalyse, Drei-Punkt-Schätzung, Earned Value Management nach ANSI/EIA-748, QCD-Kennzahlen). Aufbau angelehnt an den Projektmonitor aus meiner aktuellen Projektleiter-Tätigkeit.
 
-## The case
-An aircraft manufacturer in Hamburg must raise one station of its A320-family final assembly line from **14 to 16 aircraft per month**.
-As **Work Package Manager** at an engineering services provider, I own work package **WP-03** (fixed price, budget limit €90,000, 16 weeks, team of 6 in Hamburg and nearshore) and steer **Quality, Cost and Delivery**.
+## Ausgangslage
+Ein Flugzeughersteller in Hamburg erhöht die Rate einer Station der A320-Endmontage von **14 auf 16 Flugzeuge pro Monat**.
+Als **Projektleiter** eines Ingenieursdienstleisters verantworte ich das Arbeitspaket **WP-03** (Festpreis, Budgetobergrenze 90.000 €, 16 Wochen, 6 Mitarbeiter in Hamburg und Nearshore) und steuere **Quality, Cost und Delivery**.
 
-## The workbook – `work/WP03_Project_Monitor.xlsx`
-| Tab | What it shows | Job-ad skill |
+## Projektmonitor – `work/Projektmonitor_WP03.xlsx`
+| Tab | Inhalt | Anforderung aus der Stellenausschreibung |
 |---|---|---|
-| 1 Work Package | Customer requirements → deliverables → due weeks → acceptance criteria; team | Work Package Management, customer requirements |
-| 2 Estimate & Capacity | PERT effort estimate, fixed-price offer and margin, capacity check with overload actions | Angebote und Aufwandsschätzungen, Ressourcen- und Kapazitätsplanung |
-| 3 QCD Status W8 | Actual cost, planned vs. earned value, CPI / SPI / EAC, on-time delivery, right-first-time, traffic lights | Steuerung von Quality, Cost und Delivery |
-| 4 Changes & Actions | Scope changes and their cost, change requests, recovery actions, forecast, steering decision | Projektabwicklung, Kundenanforderungen |
+| 1 Stammdaten | Vertrag, Team, Stundensätze | Work Package Management |
+| 2 Taktanalyse | Taktzeit, Zielrate, gewählte Lösung | Manufacturing Engineering |
+| 3 Termine | Liefergegenstände, Kundenanforderungen, Abnahmekriterien, Prognose | Umsetzung von Kundenanforderungen |
+| 4 Ressourcen | Stunden je Mitarbeiter, Kapazitätsprüfung, Maßnahmen bei Überlast | Ressourcen- und Kapazitätsplanung |
+| 5 Kalkulation | Drei-Punkt-Aufwandsschätzung, Angebot, Marge | technische Angebote und Aufwandsschätzungen |
+| 6 QCD | Ist-Kosten, Earned Value, CPI/SPI, Termintreue, First Time Right, Ampel | Steuerung von Quality, Cost und Delivery |
+| 7 Risiken & Nachträge | Risikoregister, Nachtragsliste, Ergebnisprognose | Projektabwicklung |
 
-## Results
-*(to be filled in when the workbook is complete: offer price, margin, CPI/SPI at W8, actions, forecast)*
+## Ergebnisse
+*(nach Fertigstellung: Angebotspreis, Marge, CPI/SPI KW 8, Maßnahmen, Ergebnisprognose)*
 
-## Files
-- `work/WP03_Project_Monitor.xlsx` – the project monitor (4 tabs)
-- `docs/Formulas_and_Sources.md` – formulas and their sources
-- `docs/Arbeitsanleitung.md` – how the workbook is filled in, cell by cell
+## Dateien
+- `work/Projektmonitor_WP03.xlsx` – Projektmonitor (7 Tabs)
+- `docs/Formulas_and_Sources.md` – Formeln und Quellen
+- `docs/Arbeitsanleitung.md` – Ausfüllanleitung je Zelle
