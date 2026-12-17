@@ -1,94 +1,105 @@
-# Arbeitsanleitung – how to fill the workbooks
+# How to fill `work/WP03_Project_Monitor.xlsx`
 
-The workbooks in `work/` contain only project content. All instructions are here.
-In the workbooks: **orange cells** = your entries and formulas. Hover over a header with a **red triangle** for a short note.
-Formulas: `data/00_formula_reference.md`. In LibreOffice, separate formula arguments with `;`.
-Save after every task: **Ctrl+S → "Use Excel 2007-365!"**, then commit.
-
----
-
-## Hour 1 – `01_Arbeitspaket_WP03.xlsx`
-- **Taktanalyse:** takt time = how often one aircraft must leave the station (available time ÷ aircraft per month). It is a time limit, not the work needed.
-- **Austaktung:** X1 and X2 are two consecutive work positions of Station X. The aircraft section stays max. one takt at each. Rule 1: hours per position ≤ target takt. Rule 2: an operation can only be at X1 if all its predecessors are at X1.
-- **Entscheidung:** weights add up to 100%, score 1–5, weighted = weight × score.
-- **Anforderungen:** rate REQ-03 and REQ-04 (klar / unklar / widersprüchlich) and write their clarification questions – answer needed before the dependent work starts.
-- **Leistungsumfang:** in scope, exclusions, measurable acceptance criteria per deliverable, assumptions, milestone entry criteria and weeks.
-- **Anforderungsmatrix:** per requirement the deliverable that fulfils it, the acceptance criterion and how it is proven (review / test / inspection / analysis).
+Only the **orange cells** are yours. White cells are given data. In LibreOffice, separate formula arguments with `;`.
+Save after each tab: **Ctrl+S → "Use Excel 2007-365!"**, then commit:
+```bash
+git add -A && git commit -m "tab X done" && git push
+```
 
 ---
 
-## Hour 2 – `02_Kalkulation_Angebot.xlsx`
+## Tab 1 – Work Package
+Only your name in **Work Package Manager** (B6). Read the tab once: it shows what the customer wants (R1–R6), what you deliver (D1–D4), when, and when it counts as accepted.
 
-**Terms:** PSP (WBS): level 1 = work package, level 2 = deliverables D1–D4 + PM (given), level 3 = your tasks (orange rows) · O / M / P = optimistic / most likely / pessimistic hours **per unit** (`data/05_estimation_basis.csv`) · TE = expected hours · σ = uncertainty.
+---
 
-**Sheet PSP-Kalkulation**
-1. One task per orange row under its deliverable: PSP-Nr. (e.g. 1.1.1), task, deliverable, role (WPM, MEA, MEB, QE, TD, IE), quantity, unit, O/M/P.
-   - D1 → time study (per operation, 12) + line balancing study
-   - D2 → jig modification specification (1)
-   - D3 → SOI writing (per page, 18) + SOI review loop (per page, 18)
-   - D4 → FAI support (1)
-   - Only the 18 original SOI pages. The A321 pages come later as a change request.
-2. Formulas per task row (row n):
+## Tab 2 – Estimate & Capacity
+*Job ad: "technische Angebote und Aufwandsschätzungen", "Ressourcen- und Kapazitätsplanung"*
 
-| Column | Formula |
+**A – Effort estimate, rows 11–18** (type in row 11, then copy down to row 18):
+
+| Cell | Formula |
 |---|---|
-| TE je Einheit (J) | `=(Gn+4*Hn+In)/6` |
-| σ je Einheit (K) | `=(In-Gn)/6` |
-| TE gesamt (L) | `=Jn*En` |
-| σ gesamt (M) | `=Kn*En` |
-| σ² (N) | `=Mn^2` |
-| Kostensatz (O) | `=INDEX('Stundensätze'!$E$…;MATCH(Dn;'Stundensätze'!$B$…;0))` – hover the header for the exact range |
-| Kosten (P) | `=Ln*On` |
-| Verkaufssatz (Q) | same INDEX/MATCH with column D of Stundensätze |
-| Umsatz (R) | `=Ln*Qn` |
+| H11 Expected hours | `=(E11+4*F11+G11)/6` |
+| I11 Uncertainty σ | `=(G11-E11)/6` |
+| K11 Cost | `=H11*J11` |
+| M11 Price | `=H11*L11` |
 
-3. Row 1.5.1 Projektmanagement: Menge = SUM of TE gesamt of all other tasks; O = 12%, M = 14%, P = 16%. Same formulas.
-4. Summe row: SUM of L, N, P, R.
+**Row 19, project management:** H19 `=(E19+4*F19+G19)/6*SUM(H11:H18)` · K19 `=H19*J19` · M19 `=H19*L19`
+**Row 20, Total:** H20 `=SUM(H11:H19)` · K20 `=SUM(K11:K19)` · M20 `=SUM(M11:M19)`
 
-**Sheet Angebot:** fill top to bottom – column "Berechnung" gives each formula. z = your choice (1 ≈ 84%, 2 ≈ 98% confidence) – justify it. If the offer price is above €160,000 or the margin below 25%, write what you do (cut scope, clarify a requirement, accept lower margin, use more nearshore hours).
+**B – Offer, column H rows 24–33:**
 
-**Projektmonitor → Stammdaten:** Projektleiter (your name), Projektende (`=DATE(2027;1;4)+16*7`), Angebotspreis / BAC / Risikoreserve / Marge (link or copy from Angebot), period start/end dates (P1 starts 04.01.2027, each period 28 days).
+| Cell | Formula |
+|---|---|
+| H24 | `=H20` |
+| H25 | `=SQRT(SUMSQ(I11:I18))` |
+| H26 | `=1*H25` |
+| H27 | `=K20` |
+| H28 | `=H26*K20/H20` |
+| H29 | `=H27+H28` |
+| H30 | `=M20+H26*M20/H20` |
+| H31 | `=(H30-H29)/H30` (format as %) |
+| H32 | `=IF(H30<=90000;"yes";"no")` |
+| H33 | `=IF(H31>=0.25;"yes";"no")` |
 
----
-
-## Hour 3 – Projektmonitor → **Ressourcen**
-- **RACI:** R = does the work · A = accountable, exactly one per row · C = consulted · I = informed. "Anzahl A" = `=COUNTIF(F…:K…;"*A*")` → must be 1.
-- **Verfügbarkeit:** 40 h × availability % per week; 0 in absence weeks (MEA W10–W11, IE before W5).
-- **Planbedarf:** spread each role's hours from the calculation over the weeks of your schedule. Row sum = calculation.
-- **Auslastung:** `=IFERROR(plan cell/availability cell;0)`; conditional formatting > 100% red.
-- **Maßnahmen bei Überlast:** for each overload: what you do (move week, move to nearshore, other person) and what it costs.
-
----
-
-## Hour 4 – Baseline
-- **Schedule** in GanttProject (`work/04_Schedule/README.md`); milestone weeks into **Termine → Basisplan**.
-- **Kosten → Ursprungsbudget (A):** hours per role from the calculation × internal rate; Risikoreserve row.
-- **EV → EV-Methode:** per deliverable 0/100, 20/80, weighted milestones or physical % (e.g. SOI pages released ÷ 18) + reason.
-- **EV → Planwert:** budget per deliverable; PV P1–P4 = cumulative budget of work planned to be done by W4, W8, W12, W16. PV P4 = budget.
+**C – Capacity, rows 38–46:** G = link to the task's expected hours (e.g. G38 `=H11`, … G46 `=H19`) · H38 `=E38*40*F38` · I38 `=G38/H38` (format as %) · J38 `=IF(I38<=1;"ok";"overload")`, copied down.
+**Your decision:** for every "overload", write an action in column K (e.g. start the task earlier, split it between two people, move part to nearshore) and what it costs you.
 
 ---
 
-## Hour 5 – Projektmonitor → **QCD-Cockpit** (Kennzahlen, Eskalation) and **Stammdaten** (Plausibilitätsprüfung)
-- ≥ 2 KPIs per letter from the formula reference (e.g. Q: RFT, findings per review · C: CPI, margin forecast, VAC · D: SPI, OTD, milestone adherence) with target and green / amber / red limits.
-- Escalation: who is informed at amber / red, within how many days, what action.
-- Plausibilitätsprüfung: each check as a comparison formula returning TRUE/FALSE + conditional formatting.
+## Tab 3 – QCD Status W8
+*Job ad: "Steuerung von Quality, Cost und Delivery (QCD)"*
+
+**A – Actual cost:** D10 `=B10*C10`, copied to D15 · D16 `=SUM(D10:D15)` → **AC**
+
+**B – Progress:** budget per deliverable from tab 2 (`'2 Estimate & Capacity'!` = tab 2):
+- B21 `='2 Estimate & Capacity'!K11+'2 Estimate & Capacity'!K12` (D1)
+- B22 `…K13+…K14` (D2) · B23 `…K15+…K16` (D3) · B24 `…K17+…K18` (D4) · B25 `='2 Estimate & Capacity'!K19` (PM)
+- E21 `=B21*C21` (PV) · F21 `=B21*D21` (EV), copied to row 25 · row 26 = SUM of each column
+
+**C – Documents, rows 31–33:** G31 `=IF(D31<=C31;"yes";"no")` · H31 yes or no: was it accepted at first submission? You decide whether "accepted with comments" counts.
+
+**D – KPIs, column F rows 37–43:**
+
+| Row | KPI | Formula |
+|---|---|---|
+| 37 | RFT | `=COUNTIF(H31:H33;"yes")/3` |
+| 38 | Open findings | `=SUM(F31:F33)` |
+| 39 | CPI | `=F26/D16` |
+| 40 | EAC | `=B26/F39` |
+| 41 | Forecast margin | `=('2 Estimate & Capacity'!H30-F40-'2 Estimate & Capacity'!H28)/'2 Estimate & Capacity'!H30` |
+| 42 | SPI | `=F26/E26` |
+| 43 | OTD | `=COUNTIF(G31:G33;"yes")/3` |
+
+**Status, column G:** green / amber / red by the rule under the table. Example for CPI: `=IF(F39>=0.95;"green";IF(F39>=0.9;"amber";"red"))`. Then colour the cells with Format → Conditional → Condition.
+**B45:** overall status = the worst of all KPIs.
 
 ---
 
-## Hour 6 – **QCD-Cockpit → Änderungen und Risiken**, `06_Change_Request_CR01.md`
-For each event: class (customer change / internal / supplier) → Nachtrag (customer pays) or internal (reduces margin) → effort from the estimation basis, cost = h × internal rate, price = h × sales rate, expected value = probability × cost. Σ open risks ≤ Risikoreserve. Then write CR-01.
+## Tab 4 – Changes & Actions
+*Job ad: "koordinierst die Umsetzung von Kundenanforderungen bis zur erfolgreichen Projektabwicklung"*
 
----
+**A – Events, rows 11–15. Your decisions:**
+- **Type:** customer change / internal / supplier
+- **Who pays?** customer (via change request) or us
+- **Extra hours:**
+  - W3 = 6 pages × (task 3.1 hours ÷ 18)
+  - W5 = 25 h
+  - W6 = 0
+  - W7 = 0
+  - W8 = 40 h
+- **Extra cost** = hours × cost rate of the role (MEB 58, MEA 58, TD 32)
+- **Change request price** = hours × sales rate, **only** if the customer pays
+- **Delay:** in weeks
+- Row 16 = totals
 
-## Hour 7 – period close P1 (W4) and P2 (W8)
-- **Ressourcen → Ist vs. Plan:** SAP values are cumulative: P1 = W4 · P2 = W8 − W4.
-- **Kosten:** Ist = SAP hours × internal rate · Obligo (nearshore only) = order value − booked · Noch zu buchen = remaining hours × rate · Gesamt = Aktuell + Noch zu buchen · Abweichung = Budget aktuell − Gesamt.
-- **Termine:** Prognose/Ist per milestone; Pünktlich / First Time Right per document; OTD, RFT, OQD (decide and write your rule for "angenommen mit Kommentaren").
-- **EV:** check the team's progress claims against the document list with your EV technique; then EV, AC, CPI, SPI, EAC ×3, VAC, TCPI; compare with the bottom-up EAC (Kosten, Gesamt).
-  Example: budget 100 €, plan 50% done → PV 50; really 40% done → EV 40; spent 60 → AC 60 → SPI 0.8 (behind), CPI 0.67 (over budget).
-- **QCD-Cockpit:** values P1/P2 linked from the sheets, status by IF formula; recovery plan (fast-track, crash, re-scope, Nachtrag) with cost and gain; forecast SPI, EAC, margin, M4 after measures.
+**B – Recovery actions, rows 21–24:** at least 2 actions to bring SPI and margin back, each with type, effect, extra cost, owner and week.
 
----
+**C – Forecast, column E rows 28–31:**
+- Revenue = offer price + approved change request prices
+- Total cost = EAC (tab 3) + extra cost + action cost
+- Margin = (revenue − cost) ÷ revenue
+- FAI week after the supplier delay
 
-## Hour 8 – reporting
-`work/08_Status_Report_EN.md`, `work/08_Lenkungskreis_DE.md`, `work/08_Lessons_Learned.md`; then rewrite `README.md` (problem → decisions → QCD results, screenshot of the QCD-Cockpit).
+**D – Row 34:** one sentence: which decision you need from the customer (e.g. approve the change request for the A321 pages).

@@ -1,21 +1,11 @@
-# Formula reference – Work Package Management & QCD steering
+# Formulas and sources – Work Package Management & QCD steering
 
 These are the standard formulas used in work package control. Use them; do not invent your own.
 German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 1. Technical frame (Hour 1)
-| KPI | Formula |
-|---|---|
-| Available time per month | working days × shifts × hours per shift |
-| Takt time | available time per month ÷ aircraft per month |
-| Theoretical minimum sub-stations | total work content ÷ takt time → round **up** |
-| Line efficiency (%) | total work content ÷ (number of sub-stations × takt time) × 100 |
-
----
-
-## 2. Estimate & offer (Hour 2) – Aufwandsschätzung, Angebot
+## 1. Estimate & offer (tab 2) – Aufwandsschätzung, Angebot
 | KPI | Formula |
 |---|---|
 | PERT expected value TE (Erwartungswert) | (O + 4·M + P) ÷ 6 |
@@ -29,7 +19,7 @@ German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 3. Resources & capacity (Hour 3) – Ressourcen- und Kapazitätsplanung
+## 2. Capacity (tab 2) – Ressourcen- und Kapazitätsplanung
 | KPI | Formula |
 |---|---|
 | Available hours per week | 40 h × availability % (0 h in absence weeks) |
@@ -38,7 +28,7 @@ German terms in brackets are the usual terms in German project offices.
 
 ---
 
-## 4. Baseline (Hour 4) – Performance Measurement Baseline
+## 3. Planned value (tab 3)
 **PV per period** = budget of the work scheduled up to that period (cumulative).
 
 Earned value technique (EV-Methode) – choose **per deliverable before work starts**, document it, do not change it:
@@ -51,7 +41,7 @@ Earned value technique (EV-Methode) – choose **per deliverable before work sta
 
 ---
 
-## 5. Cost & Delivery – Earned Value Management (Hours 7) – Earned-Value-Analyse
+## 4. Cost & Delivery – Earned Value Management (tab 3) – Earned-Value-Analyse
 | KPI | Formula | Read it as |
 |---|---|---|
 | PV – Planned Value (Planwert) | budget of work scheduled to date | |
@@ -70,7 +60,7 @@ Earned value technique (EV-Methode) – choose **per deliverable before work sta
 
 ---
 
-## 6. Delivery KPIs
+## 5. Delivery KPIs (tab 3)
 | KPI | Formula |
 |---|---|
 | OTD – On-Time Delivery of deliverables (%) | deliverables submitted on or before due date ÷ deliverables due × 100 |
@@ -80,7 +70,7 @@ A deliverable that is due and not submitted counts as **late**.
 
 ---
 
-## 7. Quality KPIs
+## 6. Quality KPIs (tab 3)
 | KPI | Formula |
 |---|---|
 | RFT / FTR – Right First Time (%) | deliverables accepted at first submission ÷ deliverables submitted × 100 (define whether "accepted with comments" counts) |
@@ -90,31 +80,7 @@ A deliverable that is due and not submitted counts as **late**.
 
 ---
 
-## 8. Cost tracking per cost element (Projektmonitor, sheet Kosten)
-| Column | Formula |
-|---|---|
-| A – Ursprungsbudget (original budget) | from your offer calculation (frozen at kick-off) |
-| A' – Budget aktuell (current budget) | A + approved change requests (beauftragte Nachträge) |
-| B – Ist (actual cost to date) | booked hours × internal cost rate |
-| C – Obligo (commitment) | purchase order value − cost already booked (only for subcontracted work) |
-| D – Aktuell (incurred + committed) | B + C |
-| E – Noch zu buchen (estimate to complete, own staff) | remaining hours × internal cost rate |
-| G – Gesamtsumme (bottom-up EAC) | D + E |
-| H – Abweichung (variance) | A' − G → < 0 = overrun |
-
-The bottom-up EAC (re-estimate of the remaining work) should be compared with the EVM EAC (BAC ÷ CPI). A large gap needs an explanation.
-
----
-
-## 9. Schedule (sheet Termine)
-| KPI | Formula |
-|---|---|
-| Milestone delay (weeks) | forecast or actual week − baseline week |
-| Milestone adherence (%) | milestones reached on baseline date ÷ milestones due × 100 |
-
----
-
-## 10. Changes and risks (sheet QCD_Cockpit, section 4)
+## 7. Changes (tab 4)
 | KPI | Formula |
 |---|---|
 | Risk score (qualitative) | probability (1–5) × impact (1–5) |
